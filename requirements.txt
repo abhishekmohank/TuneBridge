@@ -1,0 +1,5 @@
+google-api-python-client>=2.70.0
+python-dotenv>=1.0.0
+httpx[http2]>=0.24.0
+rapidfuzz>=2.13.0
+tenacity>=8.2.0
